@@ -1,0 +1,7 @@
+.venv/
+Data/
+Models/
+Models_Trained/
+*.task
+.ipynb_checkpoints/
+__pycache__/
